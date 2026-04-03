@@ -1,0 +1,202 @@
+
+p {
+    font-size: 16px;
+    color : #465b52;
+    margin : 15px 0 20px 0 ;
+}
+* { 
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box ;
+    font-family : 'bebas', neu;
+}
+
+h1 {
+   font-size : 50px;
+   line-height : 64px;
+   color : #222;
+}
+
+h2 {
+   font-size : 46px;
+   line-height : 54px;
+   color : #222;
+}
+
+h4 {
+   font-size : 20px;
+   color : #222;
+}
+
+h6{
+   font-weight: 700;;
+   color : #222;
+}
+
+.section-p1{
+   padding: 40px 80px;
+}
+
+
+.section-m1{
+   margin: 40px 0;
+}
+
+
+body {
+   width: 100%;
+}
+
+
+#header{
+      display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 20px 80px;
+ background: #fff;
+
+ position: sticky;
+ top: 0;
+ left: 0;
+ width: 100%;
+height: 70px;
+ z-index: 10000;
+
+ box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+#logo{
+   width: 500px;
+ 
+}
+
+#navbar{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#navbar li{
+        list-style: none;
+        padding: 0 20px;
+        position: relative;
+}
+
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active{
+   color: rgb(239, 132, 2);
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+   content: "";
+   width: 30%;
+   height: 2px;
+   background:  rgb(239, 132, 2);
+   position: absolute;
+   bottom: -4px;
+   left: 20px;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* ALT LAYOUT */
+.alt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: left;
+  padding: 60px;
+}
+
+.alt img {
+  width: 40%;
+  border-radius: 10px;
+}
+
+.alt .text {
+  width: 40%;
+}
+
+/* REVERSE */
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* DARK SECTION */
+.dark {
+  background: #111827;
+  color: white;
+}
+
+
+
+
+
+
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+  border: none;
+  border-radius: 50%;
+
+  background-color: #000;
+  color: #fff;
+
+  cursor: pointer;
+  z-index: 9999;
+
+  display: none;
+}
+
+#backToTop:hover {
+  background-color: #333;
+}

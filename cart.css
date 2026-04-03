@@ -1,0 +1,353 @@
+* { 
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box ;
+    font-family : 'bebas', neu;
+}
+
+h1 {
+   font-size : 50px;
+   line-height : 64px;
+   color : #222;
+}
+
+h2 {
+   font-size : 46px;
+   line-height : 54px;
+   color : #222;
+}
+
+h4 {
+   font-size : 20px;
+   color : #222;
+}
+
+h6{
+   font-weight: 700;;
+   color : #222;
+}
+
+p {
+    font-size: 16px;
+    color : #465b52;
+    margin : 15px 0 20px 0 ;
+}
+
+
+.section-p1{
+   padding: 40px 80px;
+}
+
+
+.section-m1{
+   margin: 40px 0;
+}
+
+
+body {
+   width: 100%;
+}
+
+
+#header{
+      display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 20px 80px;
+ background: #fff;
+
+ position: sticky;
+ top: 0;
+ left: 0;
+ width: 100%;
+height: 70px;
+ z-index: 10000;
+
+ box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+#logo{
+   width: 500px;
+ 
+}
+
+#navbar{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#navbar li{
+        list-style: none;
+        padding: 0 20px;
+        position: relative;
+}
+
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active{
+   color: rgb(239, 132, 2);
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+   content: "";
+   width: 30%;
+   height: 2px;
+   background:  rgb(239, 132, 2);
+   position: absolute;
+   bottom: -4px;
+   left: 20px;
+}
+
+#cart-section {
+    width: 80%;
+    margin: auto;
+}
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.details {
+    flex: 1;
+}
+
+.qty-box {
+    margin: 10px 0;
+}
+
+.qty-box button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.delete {
+    background: red;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0;
+}
+
+.cart-item img {
+    width: 100px;
+}
+
+/* quantity buttons */
+.qty-box button {
+    padding: 6px 12px;
+    border: none;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.qty-box button:hover {
+    background: orange;
+    transform: scale(1.1);
+}
+
+/* quantity number */
+.qty-box span {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* delete button */
+.delete {
+    margin-top: 10px;
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete:hover {
+    background: red;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255,0,0,0.6);
+}
+
+
+
+/* cart item hover */
+.cart-item {
+    transition: 0.3s;
+}
+
+.cart-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* ===== Quantity Buttons ===== */
+.qty-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff9a00, #ff3c00);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.qty-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 12px rgba(255, 120, 0, 0.8);
+}
+
+/* Click effect */
+.qty-btn:active {
+    transform: scale(0.95);
+}
+
+/* Quantity number */
+.qty {
+    margin: 0 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ===== Delete Button ===== */
+.delete-btn {
+    margin-top: 12px;
+    padding: 7px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff416c, #ff0000);
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.delete-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.7);
+}
+
+/* Click */
+.delete-btn:active {
+    transform: scale(0.95);
+}
+
+.qty-btn:first-child {
+    background: linear-gradient(135deg, #ff4d4d, #cc0000); /* minus */
+}
+
+.qty-btn:last-child {
+    background: linear-gradient(135deg, #00c853, #00ff95); /* plus */
+}
+
+
+/* minus button */
+.qty-btn.minus {
+    background: linear-gradient(135deg, #ff4d4d, #cc0000);
+    color: white;
+}
+
+/* plus button */
+.qty-btn.plus {
+    background: linear-gradient(135deg, #00c853, #00ff95);
+    color: black;
+}
+
+/* common button style */
+.qty-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.qty-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+.qty {
+    margin: 0 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* delete button */
+.delete-btn {
+    margin-top: 12px;
+    padding: 7px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff416c, #ff0000);
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(255,0,0,0.6);
+}
+
+
+
+
+
+
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 50%;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  display: none; /* initially hidden */
+  z-index: 1000;
+}
+
+#backToTop:hover {
+  background-color: #333;
+}
